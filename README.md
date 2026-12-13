@@ -1,12 +1,13 @@
 ## Sai Kolanupaka
 
+**Contact:** [LinkedIn](https://www.linkedin.com/in/saikrishnakpaka)
+
 **Cloud and platform engineer.** I run OpenStack, Azure Operator Nexus, Azure and the Kubernetes
 on top of them, and I build the automation that makes maintenance and migrations safe to run on
 live estates. Most recently I designed and built **iactranslate**, which turns an infrastructure
 inventory into reviewed Infrastructure-as-Code and moves the servers to AWS, Azure or Google
 Cloud.
 
-<!-- Add a contact line here, e.g. · **Contact:** [LinkedIn](https://www.linkedin.com/in/<your-profile>) -->
 **Looking for:** Cloud / Platform / SRE / Cloud Migration roles
 
 ### Start here
